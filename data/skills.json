@@ -1,0 +1,10 @@
+{
+  "programming": ["python", "java", "javascript", "typescript", "c++", "c#", "r", "sql", "scala", "go", "bash"],
+  "data_science": ["machine learning", "deep learning", "nlp", "natural language processing", "computer vision", "statistics", "data analysis", "feature engineering", "time series", "data visualization", "a/b testing"],
+  "ml_libraries": ["scikit-learn", "tensorflow", "pytorch", "keras", "pandas", "numpy", "scipy", "matplotlib", "seaborn", "xgboost", "spacy", "nltk", "hugging face", "opencv"],
+  "data_engineering": ["spark", "hadoop", "airflow", "kafka", "etl", "data pipelines", "postgresql", "mysql", "mongodb", "snowflake", "bigquery"],
+  "cloud_devops": ["aws", "azure", "gcp", "docker", "kubernetes", "ci/cd", "git", "linux", "terraform", "mlflow"],
+  "web": ["react", "node.js", "flask", "django", "fastapi", "rest api", "html", "css", "graphql"],
+  "tools_bi": ["tableau", "power bi", "excel", "jupyter", "streamlit"],
+  "soft_skills": ["communication", "leadership", "teamwork", "problem solving", "project management", "mentoring"]
+}

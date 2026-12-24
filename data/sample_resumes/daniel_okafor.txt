@@ -1,0 +1,19 @@
+Daniel Okafor
+daniel.okafor@example.com | +44 7700 900123
+
+SUMMARY
+Machine learning engineer, 4 years of experience, focused on computer vision.
+
+SKILLS
+Python, PyTorch, OpenCV, deep learning, computer vision, Docker, Git, Linux, numpy, GCP
+
+EXPERIENCE
+Machine Learning Engineer, VisionWorks (2023 - Present)
+- Trained and deployed PyTorch object-detection models on GCP using Docker
+- Built data pipelines and monitored models with MLflow
+
+Junior Developer, Webify (2022 - 2023)
+- Developed REST API services in Python and Flask
+
+EDUCATION
+B.Eng. Computer Science, University of Manchester (2022)

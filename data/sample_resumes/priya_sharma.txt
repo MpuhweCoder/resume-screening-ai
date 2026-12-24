@@ -1,0 +1,21 @@
+Priya Sharma
+priya.sharma@example.com | +91 98765 43210 | github.com/priyasharma
+
+SUMMARY
+Data scientist with 5 years of experience building machine learning and NLP systems.
+
+SKILLS
+Python, SQL, pandas, numpy, scikit-learn, TensorFlow, PyTorch, NLP, statistics, A/B testing, Docker, AWS, Git, MLflow, Tableau, communication, problem solving
+
+EXPERIENCE
+Senior Data Scientist, Finlytics (2023 - Present)
+- Built churn prediction models with scikit-learn and XGBoost, improving retention by 12%
+- Deployed NLP services on AWS using Docker and CI/CD
+- Designed A/B testing framework and data visualization dashboards in Tableau
+
+Data Scientist, RetailCo (2021 - 2023)
+- Feature engineering and time series forecasting with Python and SQL
+
+EDUCATION
+M.Sc. Statistics, University of Delhi (2021)
+B.Sc. Mathematics, University of Delhi (2019)

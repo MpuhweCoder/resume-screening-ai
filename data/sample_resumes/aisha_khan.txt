@@ -1,0 +1,17 @@
+Aisha Khan
+aisha.khan@example.com | +92 300 1234567
+
+SUMMARY
+Recent graduate with 1 year of internship experience in data science.
+
+SKILLS
+Python, pandas, numpy, scikit-learn, SQL, machine learning, matplotlib, Jupyter, Git, statistics, teamwork
+
+EXPERIENCE
+Data Science Intern, TechNova (2025 - 2026)
+- Built a classification model with scikit-learn and pandas
+- Created data visualization notebooks using matplotlib and Jupyter
+
+EDUCATION
+B.S. Computer Science, NUST (2025)
+Certificate: Machine Learning Specialization (Coursera)

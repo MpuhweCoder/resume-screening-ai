@@ -1,0 +1,19 @@
+Job Title: Data Scientist
+
+We are looking for a Data Scientist to build and deploy machine learning models that power our product.
+
+Responsibilities
+- Build, evaluate and deploy machine learning and NLP models
+- Perform data analysis and feature engineering on large datasets
+- Create data visualization dashboards for stakeholders
+- Collaborate with engineers to ship models to production on AWS using Docker
+
+Requirements
+- 3+ years of experience in data science or machine learning
+- Strong Python, SQL, pandas, numpy and scikit-learn skills
+- Experience with deep learning frameworks such as TensorFlow or PyTorch
+- Knowledge of statistics and A/B testing
+- Familiarity with git, docker and cloud platforms (AWS or GCP)
+- Excellent communication and problem solving skills
+
+Nice to have: Spark, Airflow, MLflow, Tableau

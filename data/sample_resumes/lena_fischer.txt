@@ -1,0 +1,17 @@
+Lena Fischer
+lena.fischer@example.com | +49 151 2345 6789
+
+SUMMARY
+Business analyst with 4 years of experience in reporting and BI.
+
+SKILLS
+SQL, Excel, Tableau, Power BI, data analysis, data visualization, statistics, communication, project management, Python (basic)
+
+EXPERIENCE
+Business Analyst, LogiTrans (2022 - Present)
+- Built Tableau and Power BI dashboards for operations teams
+- Wrote complex SQL queries for data analysis and reporting
+- Led project management of a reporting migration
+
+EDUCATION
+B.A. Business Administration, University of Hamburg (2021)
